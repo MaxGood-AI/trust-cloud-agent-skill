@@ -4,7 +4,7 @@ Manage your entire [TrustCloud](https://trustcloud.ai) compliance program — co
 
 ## Why This Exists
 
-SOC 2, GDPR, HIPAA, and other compliance frameworks require continuous evidence collection, test execution, and posture monitoring. Traditionally this means context-switching to a web dashboard, clicking through forms, and manually uploading screenshots. This skill brings the full TrustCloud API (and TrustShare) into your development workflow so your AI agent can assess compliance posture, identify evidence gaps, submit evidence, and execute tests — all without leaving the terminal.
+SOC 2, GDPR, HIPAA, and other compliance frameworks require continuous evidence collection, test execution, and posture monitoring. This skill brings the full TrustCloud API (and TrustShare) into your development workflow so your AI agent can assess compliance posture, identify evidence gaps, submit evidence, and execute tests — all without leaving the terminal.
 
 ## Key Features
 
