@@ -1,5 +1,3 @@
-NEVER add new vendors to the evidence without first checking that they are, in fact, actually vendors to MaxGood.work.
-
 # TrustCloud CLI Skill for Claude Code, Codex & OpenClaw
 
 Manage your entire [TrustCloud](https://trustcloud.ai) compliance program — controls, evidence, tests, vendors, policies, and more — directly from your AI coding agent or terminal. One self-contained Python script, zero dependencies beyond the standard library.
